@@ -1,0 +1,9 @@
+# <type>(<scope>): <short summary in imperative mood>
+#
+# Allowed types:
+#   feat     - New feature, module, or automation wizard
+#   fix      - Bug fix in a script, dashboard, or config
+#   docs     - Documentation only changes
+#   ops      - Operational scripts, monitoring, backup, or runbook tooling
+#   refactor - Code change that neither fixes a bug nor adds a feature
+#   chore    - Maintenance, CI, dependencies, version bumps

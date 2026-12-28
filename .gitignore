@@ -1,0 +1,31 @@
+# Local environment and secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# SSH keys and private credentials
+*.pem
+*.key
+id_ed25519
+id_rsa
+authorized_keys
+
+# Downloaded Android packages and temporary artifacts
+*.apk
+downloads/
+tmp/
+
+# Runtime logs, metrics, caches, and local backups
+logs/
+backups/
+*.log
+*.csv
+__pycache__/
+*.pyc
+
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
